@@ -1,0 +1,22 @@
+{
+  "name": "iqmo",
+  "version": "1.0.0",
+  "description": "IQMO",
+  "main": "index.html",
+  "scripts": {
+    "sass:watch": "sass --style=expanded --watch styles:disit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Miderova/IQMO.git"
+  },
+  "author": "Vika Miderova",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Miderova/IQMO/issues"
+  },
+  "homepage": "https://github.com/Miderova/IQMO#readme",
+  "devDependencies": {
+    "sass": "^1.93.2"
+  }
+}
